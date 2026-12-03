@@ -1,0 +1,13 @@
+{
+  "name": "IndieNet.Editor",
+  "rootNamespace": "IndieNet.Editor",
+  "references": [
+    "IndieNet.Runtime",
+    "Unity.Netcode.Runtime",
+    "UnityEditor.UIBuilderModule"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}

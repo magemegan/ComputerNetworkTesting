@@ -1,37 +1,33 @@
 using System;
 
-namespace IndieNet
+namespace HexBot.Core
 {
     public enum NetworkEventType
     {
         ClientConnected,
         ClientDisconnected,
-        RpcSent,
-        RpcReceived,
-        Warning,
-        Error
+        HighLatency,
+        HighPacketLoss,
+        Custom
     }
 
     [Serializable]
     public class NetworkEvent
     {
-        public NetworkEventType eventType;
-        public ulong clientId;
-        public string description;
-        public string explanation;
-        public string timestamp;
+        public NetworkEventType EventType { get; }
+        public ulong ClientId { get; }
+        public string Message { get; }
+        public DateTime Timestamp { get; }
 
         public NetworkEvent(
-            NetworkEventType type,
-            ulong client,
-            string message,
-            string details)
+            NetworkEventType eventType,
+            ulong clientId,
+            string message)
         {
-            eventType = type;
-            clientId = client;
-            description = message;
-            explanation = details;
-            timestamp = DateTime.Now.ToString("HH:mm:ss");
+            EventType = eventType;
+            ClientId = clientId;
+            Message = message;
+            Timestamp = DateTime.Now;
         }
     }
 }

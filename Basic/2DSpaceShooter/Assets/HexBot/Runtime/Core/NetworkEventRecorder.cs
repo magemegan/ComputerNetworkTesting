@@ -1,25 +1,33 @@
 using System;
 using System.Collections.Generic;
 
-namespace IndieNet
+namespace HexBot.Core
 {
-    public static class NetworkEventRecorder
+    public class NetworkEventRecorder
     {
-        private static List<NetworkEvent> events =
+        private readonly List<NetworkEvent> events =
             new List<NetworkEvent>();
 
-        public static event Action<NetworkEvent> OnEventRecorded;
+        public IReadOnlyList<NetworkEvent> Events => events;
 
-        public static IReadOnlyList<NetworkEvent> Events => events;
+        public event Action<NetworkEvent> OnEventRecorded;
 
-        public static void RecordEvent(NetworkEvent networkEvent)
+        public void RecordEvent(
+            NetworkEventType eventType,
+            ulong clientId,
+            string message)
         {
-            events.Add(networkEvent);
+            NetworkEvent newEvent = new NetworkEvent(
+                eventType,
+                clientId,
+                message
+            );
 
-            OnEventRecorded?.Invoke(networkEvent);
+            events.Add(newEvent);
+            OnEventRecorded?.Invoke(newEvent);
         }
 
-        public static void ClearEvents()
+        public void ClearEvents()
         {
             events.Clear();
         }
