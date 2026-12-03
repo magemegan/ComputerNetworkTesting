@@ -1,8 +1,8 @@
 {
-  "name": "IndieNet.Editor",
-  "rootNamespace": "IndieNet.Editor",
+  "name": "HexBot.Editor",
+  "rootNamespace": "HexBot.Editor",
   "references": [
-    "IndieNet.Runtime",
+    "HexBot.Runtime",
     "Unity.Netcode.Runtime",
     "UnityEditor.UIBuilderModule"
   ],

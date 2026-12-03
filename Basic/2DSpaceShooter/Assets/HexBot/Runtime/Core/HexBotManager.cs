@@ -1,16 +1,16 @@
 using UnityEngine;
-using IndieNet.Core;
-using IndieNet.Integration;
-using IndieNet.Metrics;
-using IndieNet.Diagnostics;
+using HexBot.Core;
+using HexBot.Integration;
+using HexBot.Metrics;
+using HexBot.Diagnostics;
 
-namespace IndieNet
+namespace HexBot
 {
     [RequireComponent(typeof(NGOConnectionMonitor))]
     [RequireComponent(typeof(LatencyTracker))]
-    public class IndieNetManager : MonoBehaviour
+    public class HexBotManager : MonoBehaviour
     {
-        public static IndieNetManager Instance { get; private set; }
+        public static HexBotManager Instance { get; private set; }
 
         public NetworkEventRecorder EventRecorder { get; private set; }
         public NetworkMetrics Metrics { get; private set; }

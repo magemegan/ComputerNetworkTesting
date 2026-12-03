@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace IndieNet.Diagnostics
+namespace HexBot.Diagnostics
 {
     public class DiagnosticEngine
     {

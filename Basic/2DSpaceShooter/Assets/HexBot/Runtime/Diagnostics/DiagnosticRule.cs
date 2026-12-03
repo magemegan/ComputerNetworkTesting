@@ -1,4 +1,4 @@
-namespace IndieNet.Diagnostics
+namespace HexBot.Diagnostics
 {
     public enum DiagnosticSeverity
     {

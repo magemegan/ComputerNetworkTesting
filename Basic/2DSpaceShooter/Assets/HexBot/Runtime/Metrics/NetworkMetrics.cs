@@ -1,6 +1,6 @@
 using System.Collections.Generic;
 
-namespace IndieNet.Metrics
+namespace HexBot.Metrics
 {
     public class NetworkMetrics
     {
