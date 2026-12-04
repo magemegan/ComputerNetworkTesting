@@ -1,8 +1,0 @@
-{
-  "name": "HexBot.Runtime",
-  "rootNamespace": "HexBot",
-  "references": [
-    "Unity.Netcode.Runtime"
-  ],
-  "autoReferenced": true
-}
